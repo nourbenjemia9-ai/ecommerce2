@@ -83,3 +83,6 @@ git checkout main && git pull
 - **Le frontend n'atteint pas l'API** : l'URL de l'API est fixée au build ; après modification de `REACT_APP_API_BASE_URL`, refaire `docker compose up -d --build frontend`.
 - **Backend redémarre en boucle** : `docker compose logs backend` (souvent un mauvais mot de passe DB si `.env` a changé après le premier lancement → `docker compose down -v`).
 - Anciens documents (MySQL/XAMPP) conservés dans `docs/legacy-mysql/`.
+
+## Auteur
+Projet réalisé par Nour Ben Jemia (travail individuel).
