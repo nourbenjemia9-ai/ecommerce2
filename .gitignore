@@ -1,0 +1,15 @@
+# Dépendances / builds
+node_modules/
+build/
+target/
+.venv/
+
+# Logs & environnement
+*.log
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

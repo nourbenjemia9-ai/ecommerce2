@@ -1,0 +1,33 @@
+.product-details-page {
+  padding: 40px 0;
+}
+
+.product-details-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.product-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.product-details-info {
+  flex: 1 1 360px;
+}
+
+.product-details-info h1 {
+  margin-bottom: 16px;
+}
+
+.product-details-info p {
+  margin: 10px 0;
+}
+
+.product-details-info .product-price {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
