@@ -35,7 +35,7 @@ La première fois, le build prend quelques minutes (Maven + npm). Ensuite :
 - Comptes de démonstration : `admin / admin123` et `user / user123`
 - API (test rapide) : http://localhost:5050/api/products
 - Métriques brutes : http://localhost:5050/api/actuator/prometheus
-- Prometheus : http://localhost:9090 (Status → Targets : `ecommerce-backend` doit être UP)
+- Prometheus : http://localhost:9090/targets (`ecommerce-backend` doit être UP)
 - Grafana : http://localhost:3001 (`admin / admin`) → dossier « E-Commerce - Backend Spring Boot »
 
 Les variables (mots de passe, secret JWT…) ont des valeurs par défaut ; pour les changer : `cp .env.example .env`.
