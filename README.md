@@ -5,7 +5,7 @@ Application web e-commerce conteneurisée avec Docker Compose.
 | Composant | Technologie | Port |
 |---|---|---|
 | Frontend | React 18 (servi par Nginx) | http://localhost:3000 |
-| Backend | Spring Boot 2.7 (Java 11) + JWT, API REST (CRUD) | http://localhost:5050/api |
+| Backend | Spring Boot 2.7 (Java 11) + JWT, API REST (CRUD) | http://localhost:5050/api/products |
 | Base de données | PostgreSQL 16 (volume `pgdata`) | interne (`db:5432`) |
 | Monitoring | Prometheus | http://localhost:9090 |
 | Supervision | Grafana (dashboard pré-chargé) | http://localhost:3001 |
